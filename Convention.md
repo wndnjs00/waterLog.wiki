@@ -48,10 +48,10 @@
 
 
 # 4. 이슈 Convention
-* [✨ feature](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%E2%9C%A8-feature.md)
-* [🐞 bug](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%F0%9F%90%9E-bug.md)
-* [⚒️ refactor](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%E2%9A%92%EF%B8%8F-refactor.md)
-* [🚀 deploy](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%F0%9F%9A%80-deploy.md)
+* [✨ feature 템플릿](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%E2%9C%A8-feature.md)
+* [🐞 bug 템플릿](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%F0%9F%90%9E-bug.md)
+* [⚒️ refactor 템플릿](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%E2%9A%92%EF%B8%8F-refactor.md)
+* [🚀 deploy 템플릿](https://github.com/wndnjs00/waterLog/blob/dev/.github/ISSUE_TEMPLATE/%F0%9F%9A%80-deploy.md)
 
 
 # 5.PR Convention
